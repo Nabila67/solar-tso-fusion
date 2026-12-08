@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: How Far Ahead Do Live Measurements Help? Fusing a Grid Operator's Solar Forecast with Temporal Convolutional Nowcasts"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Khodeir
+    given-names: Nabila Ahmed
+    orcid: "https://orcid.org/0009-0005-8537-2464"
+    affiliation: "Electronics Research Institute, Cairo, Egypt"
+  - family-names: Eltohamy
+    given-names: M. Saber
+    orcid: "https://orcid.org/0000-0002-2170-503X"
+    affiliation: "Electronics Research Institute, Cairo, Egypt"
+keywords:
+  - solar power forecasting
+  - temporal convolutional networks
+  - TSO forecasts
+  - Elia
